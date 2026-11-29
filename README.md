@@ -1,6 +1,6 @@
 # Hi, I'm Ahmad Haarith 👋
 
-Information Technology student. I like the layer where hardware, operating systems and networks meet — and I build small tools to make sure I actually *remember* what I study.
+Cybersecurity student. I like the layer where hardware, operating systems and networks meet — and I build small tools to make sure I actually *remember* what I study.
 
 ---
 
