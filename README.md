@@ -31,7 +31,7 @@ Information Technology student. I like the layer where hardware, operating syste
 ---
 
 ### 📫 Reach me
-- ✉️ Email: `your.email@example.com`
-- 💼 LinkedIn: `linkedin.com/in/your-handle`
+- ✉️ Email: [a.haarith09@gmail.com](mailto:a.haarith09@gmail.com)
+- 💼 LinkedIn: [ahmad-haarith](https://www.linkedin.com/in/ahmad-haarith-90a031350/)
 
 <sub>Learning in public — one commit at a time.</sub>
