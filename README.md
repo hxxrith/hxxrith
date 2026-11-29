@@ -1,6 +1,6 @@
 # Hi, I'm Ahmad Haarith 👋
 
-Cybersecurity student. I like the layer where hardware, operating systems and networks meet — and I build small tools to make sure I actually *remember* what I study.
+Cybersecurity student. I like the layer where hardware, operating systems and networks meet — and I build small tools, both to make things stick and to make sense of the work itself.
 
 ---
 
@@ -24,9 +24,12 @@ Cybersecurity student. I like the layer where hardware, operating systems and ne
 
 ---
 
-### 📌 Featured project
+### 📌 Featured projects
 
-**[quizcit](https://github.com/hxxrith/quizcit)** — a single-file, offline active-recall quiz app for IT hardware revision. No framework, no build step — open it and practise.
+| | |
+|---|---|
+| **[decisionlog](https://github.com/hxxrith/decisionlog)** | A troubleshooting decision journal — log *symptom → hypothesis → action → outcome*, then see your repeat-mistake fingerprint. Python CLI + [live dashboard](https://hxxrith.github.io/decisionlog/). |
+| **[quizcit](https://github.com/hxxrith/quizcit)** | A single-file, offline active-recall quiz app for IT hardware revision. No framework, no build step — [open it and practise](https://hxxrith.github.io/quizcit/). |
 
 ---
 
