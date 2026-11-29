@@ -5,7 +5,7 @@ Cybersecurity student. I like the layer where hardware, operating systems and ne
 ---
 
 ### 🎓 About me
-- 📚 Studying **Information Technology** — PC hardware, operating systems, networking
+- 🎯 Focusing on **Cybersecurity** — PC hardware, operating systems, networking
 - 🧠 I believe in **active recall over re-reading**, so I build my own study tools
 - 🔧 Hands-on with PC assembly, troubleshooting and preventive maintenance
 - 🌱 Currently levelling up in **Python** and **networking fundamentals**
