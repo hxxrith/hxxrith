@@ -28,6 +28,7 @@ Cybersecurity student. I like the layer where hardware, operating systems and ne
 
 | | |
 |---|---|
+| **[linkclaim](https://github.com/hxxrith/linkclaim)** | Two NICs, one shared ethernet cable — claim the link by route metric with automatic failover. Windows CLI, Python stdlib. |
 | **[decisionlog](https://github.com/hxxrith/decisionlog)** | A troubleshooting decision journal — log *symptom → hypothesis → action → outcome*, then see your repeat-mistake fingerprint. Python CLI + [live dashboard](https://hxxrith.github.io/decisionlog/). |
 | **[quizcit](https://github.com/hxxrith/quizcit)** | A single-file, offline active-recall quiz app for IT hardware revision. No framework, no build step — [open it and practise](https://hxxrith.github.io/quizcit/). |
 
